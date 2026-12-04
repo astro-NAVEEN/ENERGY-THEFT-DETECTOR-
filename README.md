@@ -1,4 +1,4 @@
-# GridGuard — Smart Energy Theft & Physical Tamper Detection System
+# Smart Energy Theft & Physical Tamper Detection System
 
 > **Project Report (GitHub Submission)**  
 > **System:** ESP32-Based Dual-Sensor Current Differential, Magnetic Tamper, and GPS-Tagged IoT Monitoring Platform
